@@ -1,0 +1,3 @@
+Learning Python is fun.
+Files let us store information.
+This is my very first text file!
